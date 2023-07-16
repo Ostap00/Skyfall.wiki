@@ -1,4 +1,4 @@
---V1.1--
+## V1.1 ### 
 - changed chaotic ore item and bar to new sprite
 - changed chaotic ore to new sprite
 - changed lead pick to Lithos Pickaxe
@@ -9,6 +9,7 @@
 - changed some other names
 - changed lens to blithed lens
 - changed corruption to astral infection and changed music
---v1.1.1--
+
+## v1.1.1## 
 - changed the meteorite (asteroid) textures
 - changed hornets to plague chargers
