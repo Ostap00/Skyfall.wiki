@@ -1,3 +1,5 @@
-Welcome to the Skyfall wiki!
-Soo this is the terraria calamity pack for Tl Beta, Terraria 1.2. the pack has some bugs and inconsistencies, so I'll try to fix those.
-The original owner is: https://m.youtube.com/channel/UCbFrHKlmonF7Ig77YfvzpfQ
+Welcome!
+ill make better terraria calamity pack versions here
+i like wasting time on this stuff so ill try to make versions fast
+the original creator's channel is:https://www.youtube.com/@niphil7437 👍 
+he did a lot of stuff in this pack so huge shoutout to him
