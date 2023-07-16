@@ -3,7 +3,7 @@
 - changed chaotic ore to new sprite
 - changed lead pick to Lithos Pickaxe
 - changed the lead sword to Hellfire Flamberge
-- changed axe to sesismic hampick
+- changed axe to Seismic Hampick
 - changed calamity eye and soul slurper to their new sprites + new names
 - changed ash to Brimstone Slag
 - changed some other names
@@ -12,4 +12,4 @@
 
 ### v1.1.1 ### 
 - changed the meteorite (asteroid) textures
-- changed hornets to plague chargers
+- changed hornets to plague chargers + new names
