@@ -5,5 +5,6 @@
 4. unzip the file into a folder
 5. copy and paste the contents into: Android/Data/com.pixelcurves.tlauncher
 6. done! press start terraria to play
+
 7.if the copy and paste failed do this: put the pack into Android/Data/com.pixelcurves.tlauncher and unzip not into a folder, just unzip it here
 also if it asks to replace files, please do replace them, the pack wont work if u wont replace them
