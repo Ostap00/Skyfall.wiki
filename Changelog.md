@@ -13,3 +13,10 @@
 ### v1.1.1 ### 
 - changed the meteorite (asteroid) textures
 - changed hornets to plague chargers + new names
+
+### V1.2 ###
+- changed sand to sulphuric sand
+- changed hellstone to charred ore (and charred bar, which i made)
+- changed eerie.ogg (hell and meteorite OST) to brimstone crag OST
+- changed the Eye Of Desolation summon to new sprite
+- changed slime sprite to Astral Slime
