@@ -1,4 +1,5 @@
- the tutorial is [here](https://www.youtube.com/watch?v=FWQvqFTYUEI&t=160s), but ill try to say it here.
+###  BTW MOBILE ONLY!!! ### 
+the tutorial is [here](https://www.youtube.com/watch?v=FWQvqFTYUEI&t=160s), but ill try to say it here.
 1. download the pack, and terraria (download the pack from here)
 2. download Tl Beta, wait for it to install terraria files
 3. download ZArchiver, if not already
