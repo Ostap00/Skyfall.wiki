@@ -24,4 +24,3 @@
 ### V1.2.1 ###
 - changed Plague Cell to Murky Paste + its name
 - changed ocean music
-- secret (it has to do something with spazmatism)
