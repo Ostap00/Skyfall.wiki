@@ -1,4 +1,4 @@
-## V1.1 ### 
+## V1.1 ## 
 - changed chaotic ore item and bar to new sprite
 - changed chaotic ore to new sprite
 - changed lead pick to Lithos Pickaxe
@@ -20,3 +20,8 @@
 - changed eerie.ogg (hell and meteorite OST) to brimstone crag OST
 - changed the Eye Of Desolation summon to new sprite
 - changed slime sprite to Astral Slime
+
+### V1.2.1 ###
+- changed Plague Cell to Murky Paste + its name
+- changed ocean music
+- secret (it has to do something with spazmatism)
